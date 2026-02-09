@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1770615332577",
+    "titulo": "Estudiar para el examen",
+    "descripcion": "Repasar los conceptos de Node.js y Express",
+    "completada": false
+  },
+  {
+    "id": "1770615769479",
+    "titulo": "Limpiar al perro ",
+    "descripcion": "Debo de limpiar a daiko",
+    "completada": false
+  },
+  {
+    "id": "1770615792227",
+    "titulo": "Limpiar la mesa",
+    "descripcion": "Debo de limpiar la mesa de la cocina principal",
+    "completada": false
+  }
+]
